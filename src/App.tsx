@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { requestPersistentStorage } from './lib/offlineDb';
 import { ConsultationPad } from './pages/ConsultationPad';
 
